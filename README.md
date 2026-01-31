@@ -1,0 +1,2 @@
+# TeraHire
+Recruitment platform MVP
